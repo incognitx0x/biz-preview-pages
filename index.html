@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title id="page-title">Local Business Preview</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span id="biz-name">Your Business Name</span>
+      </div>
+      <div class="topbar-actions">
+        <a id="top-call-btn" class="btn btn-outline" href="#contact">Call Now</a>
+        <a id="top-wa-btn" class="btn btn-primary" href="#contact">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span id="biz-badge" class="badge">Trusted Local Service</span>
+          <h1 id="biz-headline">Fast, Reliable Service in Your City</h1>
+          <p id="biz-subhead" class="subhead">
+            Book an appointment or request a quote in under 30 seconds directly on WhatsApp.
+          </p>
+          <div class="cta-row">
+            <a id="hero-wa-btn" class="btn btn-primary btn-lg" href="#contact">Book on WhatsApp</a>
+            <a href="#services" class="btn btn-outline btn-lg">View Services</a>
+          </div>
+          <div class="trust-row">
+            <span id="trust-1">Verified Local Business</span>
+            <span id="trust-2">Fast Response</span>
+            <span id="trust-3">Transparent Pricing</span>
+          </div>
+        </div>
+
+        <aside class="card inquiry-card" id="contact">
+          <h2>Quick Inquiry</h2>
+          <p class="muted">Send details directly via WhatsApp—no waiting.</p>
+          <form id="inquiry-form">
+            <label>
+              Your Name
+              <input type="text" id="inq-name" placeholder="e.g. Rahul Verma" required />
+            </label>
+            <label>
+              Phone / WhatsApp
+              <input type="tel" id="inq-phone" placeholder="10-digit mobile number" required />
+            </label>
+            <label>
+              Service Needed
+              <input type="text" id="inq-note" placeholder="Briefly describe your requirement" />
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Send on WhatsApp</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Our Core Services</h2>
+        <div id="services-grid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container info-grid">
+        <div class="card">
+          <h3>Hours &amp; Location</h3>
+          <p id="biz-hours" class="muted">Mon – Sat: 9:00 AM – 8:00 PM</p>
+          <p id="biz-address" class="muted">Main Market Road, City</p>
+        </div>
+        <div class="card">
+          <h3>Direct Contact</h3>
+          <p id="biz-phone-text" class="muted">Phone: +91 90000 00000</p>
+          <p class="muted">Instant booking &amp; fee details available on WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span id="footer-copy">© 2026 Local Business</span>
+      <span class="muted">Preview Demo</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

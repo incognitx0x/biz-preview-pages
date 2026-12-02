@@ -1,0 +1,17 @@
+{
+  "name": "Sankalp Coaching Academy",
+  "theme": "indigo",
+  "badge": "Admissions Open • New Batch",
+  "headline": "Focused Classroom & Doubt-Clearing Batches",
+  "subhead": "Request fee structure, batch timings, and free demo class slots directly on WhatsApp.",
+  "phone": "+91 90000 00000",
+  "wa": "919000000000",
+  "hours": "Mon – Sat: 7:00 AM – 7:30 PM",
+  "address": "Kankarbagh, Patna",
+  "trust": ["Small Batch Size", "Weekly Mock Tests", "Free Demo Class"],
+  "services": [
+    { "title": "Foundation Batches", "desc": "Concept clarity with structured weekly practice sheets." },
+    { "title": "Test Series & Analysis", "desc": "Timed mock tests with 1-on-1 doubt resolution." },
+    { "title": "1-on-1 Mentorship", "desc": "Parent progress updates and exam strategy." }
+  ]
+}

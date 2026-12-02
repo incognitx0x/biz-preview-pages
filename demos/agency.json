@@ -1,0 +1,17 @@
+{
+  "name": "LaunchFlow Automation",
+  "theme": "indigo",
+  "badge": "24h Delivery • Fixed Price",
+  "headline": "Custom Telegram Bots, Scrapers & Fast Landing Pages",
+  "subhead": "Automate repetitive workflows, lead notifications, and data exports without bloated retainers.",
+  "phone": "+91 90000 00000",
+  "wa": "919000000000",
+  "hours": "Remote • India & Global",
+  "address": "Remote (IST)",
+  "trust": ["24–48h Delivery", "Tested Clean Code", "Pay After Preview"],
+  "services": [
+    { "title": "Telegram Lead & Alert Bots", "desc": "Capture inquiries or webhook alerts straight to Telegram." },
+    { "title": "Web Monitors & Scrapers", "desc": "Automated price/listing monitoring with CSV exports." },
+    { "title": "Fast Mobile Landing Pages", "desc": "Clean, lightweight pages wired to WhatsApp/forms." }
+  ]
+}

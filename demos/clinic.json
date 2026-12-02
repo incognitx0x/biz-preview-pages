@@ -1,0 +1,17 @@
+{
+  "name": "Apex Care Clinic",
+  "theme": "teal",
+  "badge": "Healthcare & Consultation • Patna",
+  "headline": "Book Your Clinic Slot Online in 30 Seconds",
+  "subhead": "Clear timings, fast WhatsApp appointment confirmation, and zero waiting-room guesswork.",
+  "phone": "+91 90000 00000",
+  "wa": "919000000000",
+  "hours": "Mon – Sat: 9:30 AM – 8:00 PM",
+  "address": "Boring Road, Patna",
+  "trust": ["Same-Day Slots", "Direct WhatsApp Booking", "Transparent Fees"],
+  "services": [
+    { "title": "General Consultation", "desc": "In-clinic checkups and follow-up plans." },
+    { "title": "Lab & Screening Help", "desc": "Guided diagnostics with quick report reviews." },
+    { "title": "Priority Follow-Ups", "desc": "Instant slot confirmations via WhatsApp." }
+  ]
+}

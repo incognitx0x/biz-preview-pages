@@ -1,0 +1,17 @@
+{
+  "name": "IronCore Fitness Studio",
+  "theme": "amber",
+  "badge": "Free Trial Pass Available",
+  "headline": "Strength Training & Guided Transformation Plans",
+  "subhead": "Check monthly membership plans, trainer slots, and claim a free trial session on WhatsApp.",
+  "phone": "+91 90000 00000",
+  "wa": "919000000000",
+  "hours": "Mon – Sat: 5:30 AM – 10:00 PM",
+  "address": "City Center, India",
+  "trust": ["Certified Trainers", "Flexible Timings", "Zero Hidden Fees"],
+  "services": [
+    { "title": "Strength & Conditioning", "desc": "Modern equipment with form-focused coaching." },
+    { "title": "Personal Training", "desc": "Custom workout + nutrition routines for your goal." },
+    { "title": "Trial & Monthly Passes", "desc": "Transparent plans with easy WhatsApp renewal." }
+  ]
+}
