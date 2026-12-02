@@ -1,24 +1,32 @@
 {
-  "name": "Saurabh Automation Studio",
-  "theme": "agency",
-  "themeColor": "#F9FAFB",
-  "locationLine": "Remote (India IST) • 24–48h Delivery",
-  "headline": "Custom Telegram bots, web monitors & fast booking pages",
-  "subhead": "Fixed-price Python and TypeScript automations built and tested before you pay—no bloated retainers.",
+  "name": "LaunchFlow Studio",
+  "theme": "studio",
+  "badge": "24–48h Delivery • Fixed Price",
+  "headline": "Fast Websites, Telegram Bots & Automation Built to Convert",
+  "subhead": "Zero monthly retainers. Get a live preview before you pay—built with clean code and delivered fast.",
+  "ctaLabel": "Start a 24h Build",
   "phone": "+91 90000 00000",
   "wa": "919000000000",
-  "hours": "Mon – Sun, 09:00 AM – 10:00 PM IST",
-  "address": "Remote • UPI & International",
-  "facts": [
-    ["Turnaround", "24–48 hours"],
-    ["Verification", "Tested with live demo"],
-    ["Pricing", "Starts at ₹1,000"]
+  "hours": "Remote • India (IST) & Global",
+  "address": "Remote • Full-Stack & Automation",
+  "metrics": [
+    { "label": "Turnaround", "value": "24 – 48h" },
+    { "label": "Hosting Cost", "value": "₹0 / mo" },
+    { "label": "Starter Build", "value": "From ₹1,000" }
   ],
-  "servicesHeading": "Fixed-scope packages",
-  "servicesIntro": "Pay via UPI only after reviewing your working demo.",
+  "slotOptions": ["Landing Page", "Telegram Bot", "Web Scraper / Fix"],
   "services": [
-    { "title": "Telegram lead & alert bot", "desc": "Capture inquiries, webhook alerts, or API updates straight in Telegram.", "price": "₹1,000 fixed" },
-    { "title": "Web monitor & CSV scraper", "desc": "Track price/job/site changes automatically and export clean CSVs.", "price": "₹1,000 fixed" },
-    { "title": "Mobile business booking page", "desc": "Fast, accessible GitHub Pages site wired to your WhatsApp desk.", "price": "₹1,000 fixed" }
+    { "title": "Mobile-First Business Sites", "desc": "Fast, high-converting pages wired directly to WhatsApp & forms.", "meta": "Live preview first" },
+    { "title": "Custom Telegram Bots", "desc": "Lead intake, payment/webhook alerts, and API workflows.", "meta": "Tested Python source" },
+    { "title": "Web Monitors & Scrapers", "desc": "Automated price/listing tracking with clean CSV exports.", "meta": "Scheduled or CLI" }
+  ],
+  "steps": [
+    { "title": "Share Your Goal", "desc": "Pick website, bot, or automation and describe what you need." },
+    { "title": "Review Live Preview", "desc": "Test the working demo or repo before finalizing payment." },
+    { "title": "Launch & Handover", "desc": "Receive full GitHub source code and deployment setup." }
+  ],
+  "reviews": [
+    { "quote": "Sent a working live preview within hours instead of a vague quote. Clean code and fast fixes.", "author": "Founder Client", "role": "SaaS & Automation Sprint" },
+    { "quote": "Zero-bloat setup running free on GitHub Pages with instant WhatsApp leads.", "author": "Local Business Owner", "role": "1-Page Site Launch" }
   ]
 }

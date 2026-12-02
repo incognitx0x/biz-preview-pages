@@ -1,24 +1,32 @@
 {
   "name": "Sankalp Coaching Academy",
-  "theme": "coaching",
-  "themeColor": "#FFFDF8",
-  "locationLine": "Kankarbagh, Patna • Admissions Open",
-  "headline": "Small classroom batches with weekly doubt clearing",
-  "subhead": "Request current batch timings, fee structure, and a free trial class seat directly on WhatsApp.",
+  "theme": "navy",
+  "badge": "Admissions Open • New Batch",
+  "headline": "Focused Classroom Batches With Weekly Doubt Sessions",
+  "subhead": "Request fee structure, batch timings, and reserve a free demo class seat directly on WhatsApp.",
+  "ctaLabel": "Book Free Demo Class",
   "phone": "+91 90000 00000",
   "wa": "919000000000",
-  "hours": "Mon – Sat, 07:00 AM – 07:30 PM",
-  "address": "Main Road, Kankarbagh, Patna",
-  "facts": [
-    ["Batch cap", "Max 25 students"],
-    ["Trial class", "2 free demo sessions"],
-    ["Updates", "Weekly parent reports"]
+  "hours": "Mon – Sat: 7:00 AM – 7:30 PM",
+  "address": "Kankarbagh, Patna",
+  "metrics": [
+    { "label": "Batch Size", "value": "Max 30" },
+    { "label": "Mock Tests", "value": "Weekly" },
+    { "label": "Demo Seat", "value": "Free Trial" }
   ],
-  "servicesHeading": "Active batches & fee guide",
-  "servicesIntro": "Structured classroom prep with regular mock evaluation.",
+  "slotOptions": ["Class 9–10", "Class 11–12", "Competitive Batch"],
   "services": [
-    { "title": "Foundation batch", "desc": "Concept-first classroom teaching with daily practice sheets.", "price": "From ₹1,500/mo" },
-    { "title": "Weekly mock test series", "desc": "OMR/timed tests followed by 1-on-1 paper review.", "price": "Included" },
-    { "title": "Doubt & revision clinic", "desc": "Dedicated evening faculty desk for weak topics.", "price": "Included" }
+    { "title": "Foundation Batches", "desc": "Concept mastery with daily practice sheets and board prep.", "meta": "Morning & evening" },
+    { "title": "Test Series & Analysis", "desc": "Weekly OMR/timed tests with 1-on-1 paper review.", "meta": "Every Sunday" },
+    { "title": "Parent Progress Updates", "desc": "Regular attendance and score summaries sent directly.", "meta": "Transparent tracking" }
+  ],
+  "steps": [
+    { "title": "Select Your Batch", "desc": "Pick your class or target exam track above." },
+    { "title": "Message Admissions", "desc": "Send student name & phone directly on WhatsApp." },
+    { "title": "Attend Free Demo", "desc": "Sit in 2 live classes before deciding enrollment." }
+  ],
+  "reviews": [
+    { "quote": "Small batch size actually helps—my son’s math doubts get solved the same day.", "author": "Rajesh K.", "role": "Parent • Kankarbagh" },
+    { "quote": "Got the full timetable and fee breakdown on WhatsApp within 5 minutes.", "author": "Neha M.", "role": "Class 12 Student" }
   ]
 }

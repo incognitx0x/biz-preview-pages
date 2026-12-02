@@ -1,24 +1,32 @@
 {
   "name": "Apex Care Clinic",
-  "theme": "clinic",
-  "themeColor": "#FBFBF9",
-  "locationLine": "Boring Road, Patna",
-  "headline": "Same-day appointments without waiting in line",
-  "subhead": "Check today’s consultation slots, ask about fees, and confirm your visit directly on WhatsApp in under a minute.",
+  "theme": "teal",
+  "badge": "Healthcare & Consultation • Patna",
+  "headline": "Book Your Clinic Visit Without Waiting in Line",
+  "subhead": "Check today’s open slots, confirm fees upfront, and message our front desk directly on WhatsApp.",
+  "ctaLabel": "Book Slot on WhatsApp",
   "phone": "+91 90000 00000",
   "wa": "919000000000",
-  "hours": "Mon – Sat, 09:30 AM – 08:00 PM",
-  "address": "Boring Road, Patna, Bihar",
-  "facts": [
-    ["Availability", "Same-day slots"],
-    ["Response time", "Under 10 mins on WhatsApp"],
-    ["Pricing", "Clear upfront fees"]
+  "hours": "Mon – Sat: 9:30 AM – 8:00 PM",
+  "address": "Boring Road, Patna",
+  "metrics": [
+    { "label": "Patient Rating", "value": "4.9 / 5" },
+    { "label": "Avg. Reply", "value": "< 10 min" },
+    { "label": "Same-Day Slots", "value": "Open Today" }
   ],
-  "servicesHeading": "Services & transparent pricing",
-  "servicesIntro": "Clear scope before you visit or pay.",
+  "slotOptions": ["Morning (9:30–1)", "Evening (4–8)", "Urgent Today"],
   "services": [
-    { "title": "General consultation", "desc": "Detailed checkup, prescription, and follow-up instructions.", "price": "From ₹400" },
-    { "title": "Preventive screening", "desc": "Routine health panels with clear report explanations.", "price": "From ₹799" },
-    { "title": "Priority follow-up", "desc": "Quick WhatsApp slot confirmation and test-report review.", "price": "Included 7 days" }
+    { "title": "General Consultation", "desc": "In-clinic checkups, clear prescriptions, and follow-up plans.", "meta": "Same-day slots" },
+    { "title": "Lab & Screening Help", "desc": "Guided diagnostics with quick report walkthroughs.", "meta": "Morning fasting" },
+    { "title": "Priority Follow-Ups", "desc": "Instant slot confirmations directly on WhatsApp.", "meta": "Zero queue" }
+  ],
+  "steps": [
+    { "title": "Choose Timing", "desc": "Tap morning, evening, or urgent slot preference." },
+    { "title": "Send on WhatsApp", "desc": "Your details open prefilled—no app login needed." },
+    { "title": "Walk In On Time", "desc": "Get instant slot & fee confirmation from the desk." }
+  ],
+  "reviews": [
+    { "quote": "Booked my father’s evening slot in 30 seconds on WhatsApp and walked straight in.", "author": "Ankit R.", "role": "Verified Patient • Patna" },
+    { "quote": "Timings and fees were crystal clear before we arrived. Smooth experience.", "author": "Priya S.", "role": "Verified Patient • Boring Road" }
   ]
 }

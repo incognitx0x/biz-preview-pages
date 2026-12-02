@@ -14,9 +14,11 @@ class TestPresets(unittest.TestCase):
         for fname in files:
             with open(os.path.join(demos_dir, fname), "r", encoding="utf-8") as f:
                 data = json.load(f)
-            for req in ("name", "headline", "services", "wa", "facts"):
+            for req in ("name", "theme", "headline", "metrics", "slotOptions", "services", "steps", "reviews", "wa"):
                 self.assertIn(req, data)
             self.assertGreaterEqual(len(data["services"]), 3)
+            self.assertGreaterEqual(len(data["metrics"]), 3)
+            self.assertGreaterEqual(len(data["steps"]), 3)
 
     def test_create_preset(self):
         demos_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "demos")

@@ -3,58 +3,122 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Preview Link Generator — biz-preview-pages</title>
+  <title>Live Preview Builder — biz-preview-pages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .builder-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .preview-shell {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .preview-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-alt);
+    }
+    .preview-frame-wrap {
+      display: flex;
+      justify-content: center;
+      background: #e2e8f0;
+      padding: 12px;
+    }
+    #live-iframe {
+      width: 100%;
+      height: 620px;
+      border: 0;
+      border-radius: 10px;
+      background: #ffffff;
+      transition: width 200ms ease;
+    }
+    #live-iframe.mobile-view {
+      width: 390px;
+    }
+    @media (max-width: 960px) {
+      .builder-layout { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
-<body>
+<body data-theme="studio">
   <header class="topbar">
     <div class="container topbar-inner">
-      <div class="brand">
-        <span class="brand-dot"></span>
-        <span>Live Business Preview Generator</span>
-      </div>
-      <a class="btn btn-outline" href="./?demo=agency">View Agency Demo</a>
+      <a class="brand" href="./?demo=agency">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18"/>
+          </svg>
+        </span>
+        <span>Live Client Preview Builder</span>
+      </a>
+      <a class="btn btn-outline" href="./?demo=agency">View Studio Demo</a>
     </div>
   </header>
 
   <main class="section">
-    <div class="container hero-grid">
+    <div class="container builder-layout">
       <div class="card">
-        <h2>Build a Client Preview in 10 Seconds</h2>
-        <p class="muted">Enter prospect details to generate a custom live link ready to send on WhatsApp.</p>
+        <h1 style="font-size:1.55rem;margin-bottom:6px;">Customize a Client Site</h1>
+        <p class="muted" style="margin-bottom:18px;">Fill in the business details to preview live and copy a shareable link.</p>
+
         <form id="gen-form">
-          <label>
-            Category Preset
-            <select id="g-cat" style="padding:10px;border:1px solid var(--border);border-radius:8px;font-size:0.95rem;">
-              <option value="clinic">Clinic / Doctor</option>
+          <div class="field">
+            <label for="g-cat">Niche Preset</label>
+            <select id="g-cat">
+              <option value="clinic">Clinic / Healthcare</option>
               <option value="coaching">Coaching / Academy</option>
-              <option value="gym">Gym / Fitness Studio</option>
-              <option value="agency">Agency / Freelancer</option>
+              <option value="gym">Gym / Fitness Studio (Dark)</option>
+              <option value="agency">Studio / Freelancer</option>
             </select>
-          </label>
-          <label>
-            Business Name
-            <input type="text" id="g-name" placeholder="e.g. Sharma Dental Care" required />
-          </label>
-          <label>
-            City / Area
-            <input type="text" id="g-city" placeholder="e.g. Boring Road, Patna" required />
-          </label>
-          <label>
-            WhatsApp Number (with country code, digits only)
-            <input type="text" id="g-wa" placeholder="e.g. 919876543210" required />
-          </label>
-          <button type="submit" class="btn btn-primary btn-block">Generate Live Preview Link</button>
+          </div>
+          <div class="field">
+            <label for="g-name">Business Name</label>
+            <input type="text" id="g-name" value="Sharma Dental Care" required />
+          </div>
+          <div class="field">
+            <label for="g-city">City / Area</label>
+            <input type="text" id="g-city" value="Boring Road, Patna" required />
+          </div>
+          <div class="field">
+            <label for="g-wa">WhatsApp Number (country code + digits)</label>
+            <input type="tel" id="g-wa" inputmode="tel" value="919876543210" required />
+          </div>
+          <div class="field">
+            <label for="out-url">Shareable Live URL</label>
+            <input type="text" id="out-url" readonly />
+          </div>
+          <div class="cta-row" style="margin-bottom:0;">
+            <button type="submit" class="btn btn-primary">Refresh Preview</button>
+            <button type="button" id="copy-btn" class="btn btn-outline">Copy URL</button>
+            <a id="open-preview" class="btn btn-outline" href="./?demo=clinic" target="_blank" rel="noopener">Open Tab</a>
+          </div>
+          <p id="builder-status" class="form-feedback" aria-live="polite"></p>
         </form>
       </div>
 
-      <div class="card">
-        <h3>Generated Preview URL</h3>
-        <p class="muted">Copy and open to verify, then send directly to the business owner.</p>
-        <textarea id="out-url" rows="4" readonly style="width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-family:monospace;font-size:0.86rem;"></textarea>
-        <div class="cta-row" style="margin-top:14px;">
-          <a id="open-preview" class="btn btn-primary" href="./?demo=clinic" target="_blank" rel="noopener">Open Preview</a>
-          <button id="copy-btn" type="button" class="btn btn-outline">Copy URL</button>
+      <div class="preview-shell">
+        <div class="preview-toolbar">
+          <strong style="font-size:0.88rem;">Interactive Preview</strong>
+          <div style="display:flex;gap:8px;">
+            <button type="button" id="view-desktop" class="slot-pill" aria-pressed="true">Desktop</button>
+            <button type="button" id="view-mobile" class="slot-pill" aria-pressed="false">Mobile (390px)</button>
+          </div>
+        </div>
+        <div class="preview-frame-wrap">
+          <iframe id="live-iframe" title="Live business site preview" src="./?demo=clinic"></iframe>
         </div>
       </div>
     </div>
@@ -65,27 +129,51 @@
     const out = document.getElementById("out-url");
     const openBtn = document.getElementById("open-preview");
     const copyBtn = document.getElementById("copy-btn");
+    const statusEl = document.getElementById("builder-status");
+    const iframe = document.getElementById("live-iframe");
+    const btnDesktop = document.getElementById("view-desktop");
+    const btnMobile = document.getElementById("view-mobile");
 
-    form.onsubmit = (e) => {
-      e.preventDefault();
+    function updatePreview() {
       const base = new URL("./", window.location.href).href;
       const params = new URLSearchParams({
         demo: document.getElementById("g-cat").value,
-        name: document.getElementById("g-name").value.trim(),
-        city: document.getElementById("g-city").value.trim(),
+        name: document.getElementById("g-name").value.trim() || "Local Business",
+        city: document.getElementById("g-city").value.trim() || "India",
         wa: document.getElementById("g-wa").value.replace(/\D/g, "")
       });
       const url = `${base}?${params.toString()}`;
       out.value = url;
       openBtn.href = url;
+      iframe.src = url;
+    }
+
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      updatePreview();
+      statusEl.textContent = "Preview updated.";
     };
+
+    document.getElementById("g-cat").onchange = updatePreview;
 
     copyBtn.onclick = async () => {
       if (!out.value) return;
       await navigator.clipboard.writeText(out.value);
-      copyBtn.textContent = "Copied!";
-      setTimeout(() => { copyBtn.textContent = "Copy URL"; }, 1500);
+      statusEl.textContent = "Preview URL copied to clipboard.";
     };
+
+    btnDesktop.onclick = () => {
+      iframe.classList.remove("mobile-view");
+      btnDesktop.setAttribute("aria-pressed", "true");
+      btnMobile.setAttribute("aria-pressed", "false");
+    };
+    btnMobile.onclick = () => {
+      iframe.classList.add("mobile-view");
+      btnMobile.setAttribute("aria-pressed", "true");
+      btnDesktop.setAttribute("aria-pressed", "false");
+    };
+
+    updatePreview();
   </script>
 </body>
 </html>

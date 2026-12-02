@@ -2,120 +2,121 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#FBFBF9" id="meta-theme-color" />
-  <title id="page-title">Apex Care Clinic — Online Booking</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F7FAFA" id="meta-theme-color" />
+  <title id="page-title">Apex Care Clinic — Book Online</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+<body data-theme="teal">
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="#main-content">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span id="biz-name" translate="no">Apex Care Clinic</span>
+      <a class="brand" href="#main" translate="no">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span id="biz-name">Apex Care Clinic</span>
       </a>
 
-      <nav class="niche-nav" aria-label="Preview templates">
-        <a href="?demo=clinic" data-demo-link="clinic">Clinic</a>
-        <a href="?demo=coaching" data-demo-link="coaching">Coaching</a>
-        <a href="?demo=gym" data-demo-link="gym">Fitness</a>
-        <a href="?demo=agency" data-demo-link="agency">Services</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#process">How It Works</a>
+        <a href="#visit">Visit</a>
       </nav>
 
       <div class="topbar-actions">
-        <a id="top-call-btn" class="btn btn-quiet" href="tel:+919000000000">Call desk</a>
-        <a id="top-wa-btn" class="btn btn-primary" href="#contact">WhatsApp</a>
+        <a id="top-call-btn" class="btn btn-outline" href="tel:+919000000000">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Call</span>
+        </a>
+        <a id="top-wa-btn" class="btn btn-primary" href="#contact">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
       </div>
     </div>
   </header>
 
-  <main id="main-content">
+  <main id="main">
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p id="biz-location-line" class="location-line">Boring Road, Patna</p>
-          <h1 id="biz-headline">Same-day appointments without waiting in line</h1>
+          <p id="biz-kicker" class="kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span id="biz-badge">Healthcare &amp; Consultation • Patna</span>
+          </p>
+          <h1 id="biz-headline">Book Your Clinic Visit Without Waiting in Line</h1>
           <p id="biz-subhead" class="subhead">
-            Check today’s consultation slots, ask about fees, and confirm your visit directly on WhatsApp in under a minute.
+            Check today’s open slots, confirm consultation fees upfront, and book directly on WhatsApp in under 30 seconds.
           </p>
 
           <div class="cta-row">
-            <a id="hero-wa-btn" class="btn btn-primary btn-lg" href="#contact">Book on WhatsApp</a>
-            <a href="#services" class="btn btn-outline btn-lg">View services &amp; timings</a>
+            <a id="hero-wa-btn" class="btn btn-primary btn-lg" href="#contact">
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span id="hero-cta-label">Book Slot on WhatsApp</span>
+            </a>
+            <a href="#services" class="btn btn-outline btn-lg">Explore Services</a>
           </div>
 
-          <dl class="facts-strip">
-            <div>
-              <dt id="fact-1-label">Availability</dt>
-              <dd id="fact-1-val">Same-day slots</dd>
+          <dl class="metrics-strip" id="metrics-strip">
+            <div class="metric">
+              <dt id="metric-1-label">Patient Rating</dt>
+              <dd id="metric-1-val">4.9 / 5</dd>
             </div>
-            <div>
-              <dt id="fact-2-label">Response time</dt>
-              <dd id="fact-2-val">Under 10 mins on WhatsApp</dd>
+            <div class="metric">
+              <dt id="metric-2-label">Avg. Reply</dt>
+              <dd id="metric-2-val">&lt; 10 min</dd>
             </div>
-            <div>
-              <dt id="fact-3-label">Pricing</dt>
-              <dd id="fact-3-val">Clear upfront fees</dd>
+            <div class="metric">
+              <dt id="metric-3-label">Same-Day Slots</dt>
+              <dd id="metric-3-val">Open Today</dd>
             </div>
           </dl>
         </div>
 
-        <aside class="slip" id="contact" aria-labelledby="slip-title">
-          <div class="slip-header">
-            <h2 id="slip-title">Request a slot</h2>
-            <p class="muted">Opens a pre-filled WhatsApp message—no account needed.</p>
+        <aside class="card inquiry-card" id="contact" aria-labelledby="inquiry-heading">
+          <div class="card-head">
+            <div>
+              <h2 id="inquiry-heading">Instant Booking Desk</h2>
+              <p class="muted" id="inquiry-sub">Pick a preference and send straight to our WhatsApp desk.</p>
+            </div>
+            <span class="status-pill">Online</span>
+          </div>
+
+          <div class="slot-group" role="group" aria-label="Preferred timing or option">
+            <span class="slot-label">Preferred Option</span>
+            <div id="slot-pills" class="slot-pills"></div>
           </div>
 
           <form id="inquiry-form" novalidate>
             <div class="field">
-              <label for="inq-name">Full name</label>
-              <input
-                type="text"
-                id="inq-name"
-                name="name"
-                autocomplete="name"
-                placeholder="e.g. Rahul Verma…"
-                required
-              />
+              <label for="inq-name">Full Name</label>
+              <input type="text" id="inq-name" name="name" autocomplete="name" placeholder="Rahul Verma…" required />
             </div>
-
             <div class="field">
-              <label for="inq-phone">Mobile or WhatsApp number</label>
-              <input
-                type="tel"
-                id="inq-phone"
-                name="phone"
-                inputmode="tel"
-                autocomplete="tel"
-                placeholder="e.g. 98765 43210…"
-                required
-              />
+              <label for="inq-phone">Mobile / WhatsApp Number</label>
+              <input type="tel" id="inq-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210…" required />
             </div>
-
             <div class="field">
-              <label for="inq-note">What do you need help with?</label>
-              <input
-                type="text"
-                id="inq-note"
-                name="service_note"
-                autocomplete="off"
-                placeholder="e.g. Evening slot or fee details…"
-              />
+              <label for="inq-note">What Do You Need Help With?</label>
+              <input type="text" id="inq-note" name="note" autocomplete="off" placeholder="Consultation, fee inquiry, or timing…" />
             </div>
-
             <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
-
-            <button type="submit" class="btn btn-primary btn-block">
-              Send via WhatsApp
-            </button>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Send Booking on WhatsApp</button>
           </form>
         </aside>
       </div>
@@ -124,28 +125,63 @@
     <section id="services" class="section">
       <div class="container">
         <div class="section-head">
-          <h2 id="services-heading">Services &amp; transparent pricing</h2>
-          <p class="muted" id="services-intro">Clear scope before you visit or pay.</p>
+          <div>
+            <p class="section-eyebrow">What We Offer</p>
+            <h2 id="services-heading">Core Services &amp; Transparent Care</h2>
+          </div>
+          <a id="services-wa-link" class="text-link" href="#contact">Ask about pricing on WhatsApp</a>
         </div>
-        <ol id="services-ledger" class="ledger"></ol>
+        <div id="services-grid" class="bento-grid"></div>
       </div>
     </section>
 
-    <section id="visit" class="section section-tinted">
+    <section id="process" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Simple 3-Step Flow</p>
+            <h2>How Confirmation Works</h2>
+          </div>
+        </div>
+        <ol id="steps-grid" class="steps-grid"></ol>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Local Trust</p>
+            <h2>Recent Client Feedback</h2>
+          </div>
+        </div>
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <section id="visit" class="section section-alt">
       <div class="container visit-grid">
-        <div class="visit-block">
-          <h2>Hours &amp; address</h2>
-          <p id="biz-hours" class="tabular">Mon – Sat, 09:30 AM – 08:00 PM</p>
+        <div class="card visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3>Hours &amp; Location</h3>
+          <p id="biz-hours" class="visit-primary">Mon – Sat: 9:30 AM – 8:00 PM</p>
           <p id="biz-address" class="muted">Boring Road, Patna, Bihar</p>
         </div>
 
-        <div class="visit-block">
-          <h2>Direct desk</h2>
-          <p id="biz-phone-text" class="tabular">+91 90000 00000</p>
-          <div class="desk-actions">
-            <button type="button" id="copy-phone-btn" class="btn btn-outline">
-              Copy phone number
-            </button>
+        <div class="card visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <h3>Direct Desk Contact</h3>
+          <p id="biz-phone-text" class="visit-primary">+91 90000 00000</p>
+          <div class="visit-actions">
+            <button type="button" id="copy-phone-btn" class="btn btn-outline">Copy Number</button>
             <span id="copy-status" class="muted" aria-live="polite"></span>
           </div>
         </div>
@@ -156,13 +192,19 @@
   <footer class="footer">
     <div class="container footer-inner">
       <span id="footer-copy">© 2026 Apex Care Clinic</span>
-      <span class="muted">Live mobile booking preview</span>
+      <div class="footer-links">
+        <a href="builder.html">Customize Preview</a>
+        <a href="./?demo=clinic">Clinic</a>
+        <a href="./?demo=coaching">Coaching</a>
+        <a href="./?demo=gym">Gym</a>
+        <a href="./?demo=agency">Agency</a>
+      </div>
     </div>
   </footer>
 
-  <div class="mobile-bar" aria-label="Quick contact actions">
-    <a id="mob-call-btn" class="btn btn-outline" href="tel:+919000000000">Call</a>
-    <a id="mob-wa-btn" class="btn btn-primary" href="#contact">Book on WhatsApp</a>
+  <div class="mobile-sticky-bar" role="region" aria-label="Quick contact actions">
+    <a id="sticky-call-btn" class="btn btn-outline" href="tel:+919000000000">Call Now</a>
+    <a id="sticky-wa-btn" class="btn btn-primary" href="#contact">Book on WhatsApp</a>
   </div>
 
   <script src="app.js"></script>

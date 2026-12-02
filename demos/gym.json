@@ -1,24 +1,32 @@
 {
   "name": "IronCore Fitness Studio",
-  "theme": "gym",
-  "themeColor": "#F6F5F1",
-  "locationLine": "City Center • Free Trial Session",
-  "headline": "Guided strength training without crowded floor wait times",
-  "subhead": "See monthly plans, trainer-led slots, and book your trial workout directly on WhatsApp.",
+  "theme": "athletic",
+  "badge": "Free 1-Day Trial Pass",
+  "headline": "Strength Training & Guided Transformations That Stick",
+  "subhead": "Check monthly plans, trainer availability, and claim a free trial workout session via WhatsApp.",
+  "ctaLabel": "Claim Free Trial Pass",
   "phone": "+91 90000 00000",
   "wa": "919000000000",
-  "hours": "Mon – Sat, 05:30 AM – 10:00 PM",
-  "address": "2nd Floor, City Center Plaza",
-  "facts": [
-    ["Trial pass", "First session free"],
-    ["Coaching", "Certified floor trainers"],
-    ["Plans", "Zero hidden fees"]
+  "hours": "Mon – Sat: 5:30 AM – 10:00 PM",
+  "address": "City Center, India",
+  "metrics": [
+    { "label": "Open Hours", "value": "16.5 hrs/day" },
+    { "label": "Trial Session", "value": "₹0 Today" },
+    { "label": "Coaches", "value": "Certified" }
   ],
-  "servicesHeading": "Memberships & coaching plans",
-  "servicesIntro": "Straightforward monthly and quarterly options.",
+  "slotOptions": ["Morning Shift", "Evening Shift", "Personal Training"],
   "services": [
-    { "title": "Open floor membership", "desc": "Full cardio + strength zone access during all shift hours.", "price": "From ₹999/mo" },
-    { "title": "Guided beginner track", "desc": "Form checks, 4-week split plan, and weekly check-ins.", "price": "From ₹1,800/mo" },
-    { "title": "1-on-1 personal training", "desc": "Dedicated coach for fat loss, mobility, or strength goals.", "price": "Custom quote" }
+    { "title": "Strength & Conditioning", "desc": "Full free-weight zone, racks, and form-focused coaching.", "meta": "Included in membership" },
+    { "title": "1-on-1 Personal Training", "desc": "Custom workout splits + realistic Indian diet guidance.", "meta": "4 / 8 / 12-week plans" },
+    { "title": "Flexible Monthly Passes", "desc": "Clear pricing with zero hidden registration surprises.", "meta": "Quarterly discounts" }
+  ],
+  "steps": [
+    { "title": "Pick Your Shift", "desc": "Select morning, evening, or personal training." },
+    { "title": "Lock Your Trial", "desc": "Send your name on WhatsApp to reserve a trial slot." },
+    { "title": "Train With a Coach", "desc": "Get a baseline assessment and tour on day one." }
+  ],
+  "reviews": [
+    { "quote": "Clean equipment, zero pushy sales, and trainers actually correct your squat form.", "author": "Vikram D.", "role": "Member • 8 Months" },
+    { "quote": "Morning 6 AM slot is super well-managed even during peak hours.", "author": "Rohan T.", "role": "Member • Transformation Track" }
   ]
 }
