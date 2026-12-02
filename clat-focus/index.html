@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F8FAFC" />
+  <title>CLAT FOCUS Tutorials — Law Entrance Coaching in Kankarbagh, Patna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .syllabus-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .syllabus-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .syllabus-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+    .mentor-banner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+      gap: 24px;
+      align-items: center;
+    }
+    .checklist {
+      list-style: none;
+      margin: 14px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+    .check-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    @media (max-width: 1020px) {
+      .syllabus-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .mentor-banner {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 540px) {
+      .syllabus-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body data-theme="navy">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#main" translate="no">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v18"/><path d="M5 8h14"/><path d="M3 14l2-6 2 6a2 2 0 0 1-4 0z"/><path d="M17 14l2-6 2 6a2 2 0 0 1-4 0z"/>
+          </svg>
+        </span>
+        <span>CLAT FOCUS Tutorials</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#programs">Programs</a>
+        <a href="#syllabus">CLAT Sections</a>
+        <a href="#mentor">Mentorship</a>
+        <a href="#visit">Visit Center</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a class="btn btn-outline" href="tel:+919661117063">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Call</span>
+        </a>
+        <a class="btn btn-primary" href="https://wa.me/919661117063?text=Hi%20CLAT%20FOCUS%20Tutorials%2C%20I%20would%20like%20details%20for%20the%20upcoming%20batch%20and%20demo%20class." target="_blank" rel="noopener">
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span>Est. 2013 • Kankarbagh, Patna</span>
+          </p>
+          <h1>Focused CLAT, AILET &amp; Law Entrance Prep in Patna</h1>
+          <p class="subhead">
+            Small classroom &amp; online batches mentored by CNLU alumnus Neeraj Kumar—built for personal doubt clearing, regular mock analysis, and bilingual Hindi/English support.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#contact">Book Free Demo Class</a>
+            <a class="btn btn-outline btn-lg" href="#programs">Explore Batches</a>
+          </div>
+
+          <dl class="metrics-strip">
+            <div class="metric">
+              <dt>Legacy</dt>
+              <dd>Since 2013</dd>
+            </div>
+            <div class="metric">
+              <dt>Exams Covered</dt>
+              <dd>CLAT • AILET • CUET</dd>
+            </div>
+            <div class="metric">
+              <dt>Student Rating</dt>
+              <dd>4.8 / 5</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="card inquiry-card" id="contact" aria-labelledby="inquiry-heading">
+          <div class="card-head">
+            <div>
+              <h2 id="inquiry-heading">Admissions &amp; Demo Desk</h2>
+              <p class="muted">Select your target batch and send directly to our counselor on WhatsApp.</p>
+            </div>
+            <span class="status-pill">Open</span>
+          </div>
+
+          <div class="slot-group" role="group" aria-label="Target batch selection">
+            <span class="slot-label">Target Program</span>
+            <div id="cft-pills" class="slot-pills">
+              <button type="button" class="slot-pill" aria-pressed="true" data-batch="CLAT Target Batch">CLAT Target Batch</button>
+              <button type="button" class="slot-pill" aria-pressed="false" data-batch="AILET / State Law">AILET / Law</button>
+              <button type="button" class="slot-pill" aria-pressed="false" data-batch="Crash Course / Mocks">Crash Course</button>
+              <button type="button" class="slot-pill" aria-pressed="false" data-batch="CUET Prep">CUET</button>
+            </div>
+          </div>
+
+          <form id="cft-form" novalidate>
+            <div class="field">
+              <label for="cft-name">Student / Parent Name</label>
+              <input type="text" id="cft-name" name="name" autocomplete="name" placeholder="Ananya Singh…" required />
+            </div>
+            <div class="field">
+              <label for="cft-phone">Mobile / WhatsApp Number</label>
+              <input type="tel" id="cft-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210…" required />
+            </div>
+            <div class="field">
+              <label for="cft-mode">Preferred Mode (Offline Kankarbagh / Online)</label>
+              <input type="text" id="cft-mode" name="mode" autocomplete="off" placeholder="Offline classroom or online batch…" />
+            </div>
+            <p id="cft-feedback" class="form-feedback" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Request Batch Details on WhatsApp</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="programs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Structured Programs</p>
+            <h2>Courses Built for NLU &amp; Top Law Admissions</h2>
+          </div>
+          <a class="text-link" href="tel:+919661117063">Call +91 96611 17063 for fee breakdown</a>
+        </div>
+
+        <div class="bento-grid">
+          <article class="card service-card featured">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="service-title">CLAT &amp; AILET Target Batches</h3>
+            <p class="muted">Full-syllabus classroom &amp; online coaching for Class 11, Class 12, and droppers with customized printed &amp; digital study modules.</p>
+            <span class="service-meta">Weekday &amp; Weekend Batches</span>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3 class="service-title">Crash Courses &amp; Mock Test Series</h3>
+            <p class="muted">Intensive revision sprints, passage-based practice sets, and regular full-length mocks with personal score reviews.</p>
+            <span class="service-meta">CLAT • AILET • LSAT / SET</span>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="service-title">CUET &amp; Bilingual Foundation</h3>
+            <p class="muted">Dedicated CUET UG prep alongside Hindi &amp; English bilingual instruction so students from every board build speed and accuracy.</p>
+            <span class="service-meta">Offline (Patna) &amp; Live Online</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="syllabus" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Complete Exam Mastery</p>
+            <h2>All 5 CLAT Sections Covered Step by Step</h2>
+          </div>
+        </div>
+        <div class="syllabus-grid">
+          <div class="syllabus-card">
+            <span class="syllabus-tag">Legal</span>
+            <h3 class="service-title">Legal Reasoning</h3>
+            <p class="muted">Passage-based legal principles, landmark rulings, and fast issue-spotting.</p>
+          </div>
+          <div class="syllabus-card">
+            <span class="syllabus-tag">GK &amp; CA</span>
+            <h3 class="service-title">Current Affairs</h3>
+            <p class="muted">Curated monthly compendiums and static GK linked to national events.</p>
+          </div>
+          <div class="syllabus-card">
+            <span class="syllabus-tag">Verbal</span>
+            <h3 class="service-title">English Language</h3>
+            <p class="muted">Reading comprehension speed, tone inference, and grammar precision.</p>
+          </div>
+          <div class="syllabus-card">
+            <span class="syllabus-tag">Logic</span>
+            <h3 class="service-title">Logical Reasoning</h3>
+            <p class="muted">Critical reasoning arguments, assumptions, and analytical puzzles.</p>
+          </div>
+          <div class="syllabus-card">
+            <span class="syllabus-tag">Quant</span>
+            <h3 class="service-title">Quantitative Tech</h3>
+            <p class="muted">Data interpretation, ratios, and quick mental calculation drills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mentor" class="section">
+      <div class="container mentor-banner">
+        <div>
+          <p class="section-eyebrow">CNLU Alumnus Mentorship</p>
+          <h2 style="font-family:var(--font-display);font-size:clamp(1.5rem,2.7vw,2.05rem);margin:0 0 12px;">Guided Personally by Neeraj Kumar</h2>
+          <p class="muted">
+            Unlike crowded mega-chains where students get lost in 200-seat halls, CLAT FOCUS Tutorials keeps batches focused so every aspirant receives direct mentorship from Chanakya National Law University (CNLU) alumnus Neeraj Sir.
+          </p>
+          <ul class="checklist">
+            <li>
+              <span class="check-dot" aria-hidden="true">✓</span>
+              <span>Small batch sizes for individual attention and same-day doubt resolution</span>
+            </li>
+            <li>
+              <span class="check-dot" aria-hidden="true">✓</span>
+              <span>Regular mock tests with detailed performance feedback for students &amp; parents</span>
+            </li>
+            <li>
+              <span class="check-dot" aria-hidden="true">✓</span>
+              <span>Bilingual (Hindi &amp; English) classroom + online flexibility in Patna</span>
+            </li>
+          </ul>
+        </div>
+
+        <ol class="steps-grid" style="grid-template-columns:1fr;">
+          <li class="card step-card">
+            <span class="step-num">01 • Foundation</span>
+            <h3>Concept &amp; Passage Strategy</h3>
+            <p class="muted">Build rock-solid fundamentals across all 5 CLAT &amp; AILET sections.</p>
+          </li>
+          <li class="card step-card">
+            <span class="step-num">02 • Testing</span>
+            <h3>Weekly Mocks &amp; Review</h3>
+            <p class="muted">Pinpoint weak sections early with timed exam simulations.</p>
+          </li>
+          <li class="card step-card">
+            <span class="step-num">03 • Rank Push</span>
+            <h3>1-on-1 NLU Mentorship</h3>
+            <p class="muted">Refine attempt order and time-management before exam day.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="visit" class="section section-alt">
+      <div class="container visit-grid">
+        <div class="card visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <h3>Patna Center Address</h3>
+          <p class="visit-primary">Savita Sadan, Professor’s Colony, N-6</p>
+          <p class="muted">Near Munna Chak, beside Aastha Lok Hospital, Kankarbagh, Patna, Bihar – 800020</p>
+        </div>
+
+        <div class="card visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <h3>Admissions &amp; Counseling Desk</h3>
+          <p class="visit-primary">+91 96611 17063 • clatfocus@gmail.com</p>
+          <div class="visit-actions">
+            <button type="button" id="cft-copy-btn" class="btn btn-outline">Copy Phone</button>
+            <a class="btn btn-primary" href="https://wa.me/919661117063?text=Hi%20CLAT%20FOCUS%20Tutorials%2C%20please%20share%20batch%20timings%20and%20demo%20class%20details." target="_blank" rel="noopener">Message on WhatsApp</a>
+            <span id="cft-copy-status" class="muted" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 CLAT FOCUS Tutorials • Kankarbagh, Patna</span>
+      <div class="footer-links">
+        <a href="tel:+919661117063">+91 96611 17063</a>
+        <a href="mailto:clatfocus@gmail.com">clatfocus@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" role="region" aria-label="Quick contact actions">
+    <a class="btn btn-outline" href="tel:+919661117063">Call +91 96611 17063</a>
+    <a class="btn btn-primary" href="#contact">Book Free Demo</a>
+  </div>
+
+  <script>
+    let selectedBatch = "CLAT Target Batch";
+    const pills = document.querySelectorAll("#cft-pills .slot-pill");
+    pills.forEach((btn) => {
+      btn.onclick = () => {
+        selectedBatch = btn.dataset.batch;
+        pills.forEach((p) => p.setAttribute("aria-pressed", "false"));
+        btn.setAttribute("aria-pressed", "true");
+      };
+    });
+
+    const form = document.getElementById("cft-form");
+    const feedback = document.getElementById("cft-feedback");
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      const nameEl = document.getElementById("cft-name");
+      const phoneEl = document.getElementById("cft-phone");
+      const modeEl = document.getElementById("cft-mode");
+      const name = nameEl.value.trim();
+      const phone = phoneEl.value.trim();
+      const mode = modeEl.value.trim();
+      if (!name) {
+        feedback.textContent = "Please enter student or parent name.";
+        nameEl.focus();
+        return;
+      }
+      if (phone.replace(/\D/g, "").length < 8) {
+        feedback.textContent = "Please enter a valid 10-digit mobile number.";
+        phoneEl.focus();
+        return;
+      }
+      feedback.textContent = "Opening WhatsApp…";
+      const msg = `Hi CLAT FOCUS Tutorials, I'm ${name} (${phone}). Interested in: ${selectedBatch}. Mode: ${mode || "Offline/Online info"}.`;
+      window.open(`https://wa.me/919661117063?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    };
+
+    const copyBtn = document.getElementById("cft-copy-btn");
+    const copyStatus = document.getElementById("cft-copy-status");
+    copyBtn.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText("+91 96611 17063");
+        copyStatus.textContent = "Phone copied";
+        setTimeout(() => { copyStatus.textContent = ""; }, 2000);
+      } catch (_) {
+        copyStatus.textContent = "+91 96611 17063";
+      }
+    };
+  </script>
+</body>
+</html>
