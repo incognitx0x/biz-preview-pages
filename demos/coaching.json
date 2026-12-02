@@ -1,17 +1,24 @@
 {
   "name": "Sankalp Coaching Academy",
-  "theme": "indigo",
-  "badge": "Admissions Open • New Batch",
-  "headline": "Focused Classroom & Doubt-Clearing Batches",
-  "subhead": "Request fee structure, batch timings, and free demo class slots directly on WhatsApp.",
+  "theme": "coaching",
+  "themeColor": "#FFFDF8",
+  "locationLine": "Kankarbagh, Patna • Admissions Open",
+  "headline": "Small classroom batches with weekly doubt clearing",
+  "subhead": "Request current batch timings, fee structure, and a free trial class seat directly on WhatsApp.",
   "phone": "+91 90000 00000",
   "wa": "919000000000",
-  "hours": "Mon – Sat: 7:00 AM – 7:30 PM",
-  "address": "Kankarbagh, Patna",
-  "trust": ["Small Batch Size", "Weekly Mock Tests", "Free Demo Class"],
+  "hours": "Mon – Sat, 07:00 AM – 07:30 PM",
+  "address": "Main Road, Kankarbagh, Patna",
+  "facts": [
+    ["Batch cap", "Max 25 students"],
+    ["Trial class", "2 free demo sessions"],
+    ["Updates", "Weekly parent reports"]
+  ],
+  "servicesHeading": "Active batches & fee guide",
+  "servicesIntro": "Structured classroom prep with regular mock evaluation.",
   "services": [
-    { "title": "Foundation Batches", "desc": "Concept clarity with structured weekly practice sheets." },
-    { "title": "Test Series & Analysis", "desc": "Timed mock tests with 1-on-1 doubt resolution." },
-    { "title": "1-on-1 Mentorship", "desc": "Parent progress updates and exam strategy." }
+    { "title": "Foundation batch", "desc": "Concept-first classroom teaching with daily practice sheets.", "price": "From ₹1,500/mo" },
+    { "title": "Weekly mock test series", "desc": "OMR/timed tests followed by 1-on-1 paper review.", "price": "Included" },
+    { "title": "Doubt & revision clinic", "desc": "Dedicated evening faculty desk for weak topics.", "price": "Included" }
   ]
 }

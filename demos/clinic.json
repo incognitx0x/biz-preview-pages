@@ -1,17 +1,24 @@
 {
   "name": "Apex Care Clinic",
-  "theme": "teal",
-  "badge": "Healthcare & Consultation • Patna",
-  "headline": "Book Your Clinic Slot Online in 30 Seconds",
-  "subhead": "Clear timings, fast WhatsApp appointment confirmation, and zero waiting-room guesswork.",
+  "theme": "clinic",
+  "themeColor": "#FBFBF9",
+  "locationLine": "Boring Road, Patna",
+  "headline": "Same-day appointments without waiting in line",
+  "subhead": "Check today’s consultation slots, ask about fees, and confirm your visit directly on WhatsApp in under a minute.",
   "phone": "+91 90000 00000",
   "wa": "919000000000",
-  "hours": "Mon – Sat: 9:30 AM – 8:00 PM",
-  "address": "Boring Road, Patna",
-  "trust": ["Same-Day Slots", "Direct WhatsApp Booking", "Transparent Fees"],
+  "hours": "Mon – Sat, 09:30 AM – 08:00 PM",
+  "address": "Boring Road, Patna, Bihar",
+  "facts": [
+    ["Availability", "Same-day slots"],
+    ["Response time", "Under 10 mins on WhatsApp"],
+    ["Pricing", "Clear upfront fees"]
+  ],
+  "servicesHeading": "Services & transparent pricing",
+  "servicesIntro": "Clear scope before you visit or pay.",
   "services": [
-    { "title": "General Consultation", "desc": "In-clinic checkups and follow-up plans." },
-    { "title": "Lab & Screening Help", "desc": "Guided diagnostics with quick report reviews." },
-    { "title": "Priority Follow-Ups", "desc": "Instant slot confirmations via WhatsApp." }
+    { "title": "General consultation", "desc": "Detailed checkup, prescription, and follow-up instructions.", "price": "From ₹400" },
+    { "title": "Preventive screening", "desc": "Routine health panels with clear report explanations.", "price": "From ₹799" },
+    { "title": "Priority follow-up", "desc": "Quick WhatsApp slot confirmation and test-report review.", "price": "Included 7 days" }
   ]
 }

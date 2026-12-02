@@ -1,17 +1,24 @@
 {
-  "name": "LaunchFlow Automation",
-  "theme": "indigo",
-  "badge": "24h Delivery • Fixed Price",
-  "headline": "Custom Telegram Bots, Scrapers & Fast Landing Pages",
-  "subhead": "Automate repetitive workflows, lead notifications, and data exports without bloated retainers.",
+  "name": "Saurabh Automation Studio",
+  "theme": "agency",
+  "themeColor": "#F9FAFB",
+  "locationLine": "Remote (India IST) • 24–48h Delivery",
+  "headline": "Custom Telegram bots, web monitors & fast booking pages",
+  "subhead": "Fixed-price Python and TypeScript automations built and tested before you pay—no bloated retainers.",
   "phone": "+91 90000 00000",
   "wa": "919000000000",
-  "hours": "Remote • India & Global",
-  "address": "Remote (IST)",
-  "trust": ["24–48h Delivery", "Tested Clean Code", "Pay After Preview"],
+  "hours": "Mon – Sun, 09:00 AM – 10:00 PM IST",
+  "address": "Remote • UPI & International",
+  "facts": [
+    ["Turnaround", "24–48 hours"],
+    ["Verification", "Tested with live demo"],
+    ["Pricing", "Starts at ₹1,000"]
+  ],
+  "servicesHeading": "Fixed-scope packages",
+  "servicesIntro": "Pay via UPI only after reviewing your working demo.",
   "services": [
-    { "title": "Telegram Lead & Alert Bots", "desc": "Capture inquiries or webhook alerts straight to Telegram." },
-    { "title": "Web Monitors & Scrapers", "desc": "Automated price/listing monitoring with CSV exports." },
-    { "title": "Fast Mobile Landing Pages", "desc": "Clean, lightweight pages wired to WhatsApp/forms." }
+    { "title": "Telegram lead & alert bot", "desc": "Capture inquiries, webhook alerts, or API updates straight in Telegram.", "price": "₹1,000 fixed" },
+    { "title": "Web monitor & CSV scraper", "desc": "Track price/job/site changes automatically and export clean CSVs.", "price": "₹1,000 fixed" },
+    { "title": "Mobile business booking page", "desc": "Fast, accessible GitHub Pages site wired to your WhatsApp desk.", "price": "₹1,000 fixed" }
   ]
 }

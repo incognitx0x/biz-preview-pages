@@ -3,7 +3,7 @@ import os
 import tempfile
 import unittest
 
-from scripts.new_demo import create_preset, slugify
+from scripts.new_demo import create_preset
 
 
 class TestPresets(unittest.TestCase):
@@ -14,13 +14,13 @@ class TestPresets(unittest.TestCase):
         for fname in files:
             with open(os.path.join(demos_dir, fname), "r", encoding="utf-8") as f:
                 data = json.load(f)
-            for req in ("name", "headline", "services", "wa"):
+            for req in ("name", "headline", "services", "wa", "facts"):
                 self.assertIn(req, data)
+            self.assertGreaterEqual(len(data["services"]), 3)
 
     def test_create_preset(self):
         demos_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "demos")
         with tempfile.TemporaryDirectory() as tmp:
-            # Copy base clinic.json into temp dir
             with open(os.path.join(demos_dir, "clinic.json"), "r", encoding="utf-8") as src:
                 with open(os.path.join(tmp, "clinic.json"), "w", encoding="utf-8") as dst:
                     dst.write(src.read())

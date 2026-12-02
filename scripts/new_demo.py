@@ -17,7 +17,7 @@ def create_preset(name: str, category: str, city: str, wa: str, phone: str, out_
         data = json.load(f)
     data["name"] = name
     data["address"] = city
-    data["badge"] = f"Trusted Local Service • {city}"
+    data["locationLine"] = f"{city}"
     data["wa"] = re.sub(r"\D", "", wa)
     data["phone"] = phone
     slug = slugify(name)

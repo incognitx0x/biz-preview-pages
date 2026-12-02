@@ -1,15 +1,14 @@
 # biz-preview-pages
 
-Fast, mobile-first, zero-dependency landing page & WhatsApp lead-capture template designed for **live client previews** on GitHub Pages.
+Accessible, mobile-first business booking & service preview templates built with `frontend-design` and `web-design-guidelines` craft for instant GitHub Pages deployment.
 
 ## Features
-- Loads niche presets (`?demo=clinic`, `?demo=coaching`, `?demo=gym`, `?demo=agency`) or safe URL overrides (`?name=...&city=...&wa=...`)
-- Instant **WhatsApp prefilled booking/inquiry** buttons + interactive callback modal/form
-- Zero external CSS/JS dependencies (loads fast on mobile networks)
-- Safe DOM text rendering (`textContent` only)
-- Includes `scripts/new_demo.py` to generate dedicated client config files in seconds
+- Editorial typography (`Fraunces` + `Plus Jakarta Sans`), ruled service ledger, and 4 domain-specific palettes (`clinic`, `coaching`, `gym`, `agency`)
+- Interactive URL-synced preset switcher (`?demo=clinic`, `?demo=coaching`, `?demo=gym`, `?demo=agency`) plus safe query parameter overrides (`?name=...&city=...&wa=...`)
+- Accessible inquiry slip with `aria-live` inline validation, keyboard focus rings, `prefers-reduced-motion` support, and mobile sticky action bar
+- One-tap phone copy button and pre-filled WhatsApp booking links
 
-## Local Test
+## Run Tests
 
 ```bash
 python3 -m unittest discover -s tests -v
