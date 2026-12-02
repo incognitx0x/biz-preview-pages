@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Preview Link Generator — biz-preview-pages</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Live Business Preview Generator</span>
+      </div>
+      <a class="btn btn-outline" href="./?demo=agency">View Agency Demo</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container hero-grid">
+      <div class="card">
+        <h2>Build a Client Preview in 10 Seconds</h2>
+        <p class="muted">Enter prospect details to generate a custom live link ready to send on WhatsApp.</p>
+        <form id="gen-form">
+          <label>
+            Category Preset
+            <select id="g-cat" style="padding:10px;border:1px solid var(--border);border-radius:8px;font-size:0.95rem;">
+              <option value="clinic">Clinic / Doctor</option>
+              <option value="coaching">Coaching / Academy</option>
+              <option value="gym">Gym / Fitness Studio</option>
+              <option value="agency">Agency / Freelancer</option>
+            </select>
+          </label>
+          <label>
+            Business Name
+            <input type="text" id="g-name" placeholder="e.g. Sharma Dental Care" required />
+          </label>
+          <label>
+            City / Area
+            <input type="text" id="g-city" placeholder="e.g. Boring Road, Patna" required />
+          </label>
+          <label>
+            WhatsApp Number (with country code, digits only)
+            <input type="text" id="g-wa" placeholder="e.g. 919876543210" required />
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Generate Live Preview Link</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Generated Preview URL</h3>
+        <p class="muted">Copy and open to verify, then send directly to the business owner.</p>
+        <textarea id="out-url" rows="4" readonly style="width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-family:monospace;font-size:0.86rem;"></textarea>
+        <div class="cta-row" style="margin-top:14px;">
+          <a id="open-preview" class="btn btn-primary" href="./?demo=clinic" target="_blank" rel="noopener">Open Preview</a>
+          <button id="copy-btn" type="button" class="btn btn-outline">Copy URL</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const form = document.getElementById("gen-form");
+    const out = document.getElementById("out-url");
+    const openBtn = document.getElementById("open-preview");
+    const copyBtn = document.getElementById("copy-btn");
+
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      const base = new URL("./", window.location.href).href;
+      const params = new URLSearchParams({
+        demo: document.getElementById("g-cat").value,
+        name: document.getElementById("g-name").value.trim(),
+        city: document.getElementById("g-city").value.trim(),
+        wa: document.getElementById("g-wa").value.replace(/\D/g, "")
+      });
+      const url = `${base}?${params.toString()}`;
+      out.value = url;
+      openBtn.href = url;
+    };
+
+    copyBtn.onclick = async () => {
+      if (!out.value) return;
+      await navigator.clipboard.writeText(out.value);
+      copyBtn.textContent = "Copied!";
+      setTimeout(() => { copyBtn.textContent = "Copy URL"; }, 1500);
+    };
+  </script>
+</body>
+</html>
