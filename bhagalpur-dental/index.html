@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F7FAFA" />
+  <title>Bhagalpur Dental Clinic — Dr. Sulekha | Boring Road, Patna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .treatment-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .doctor-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .trust-list {
+      list-style: none;
+      margin: 14px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .trust-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.95rem;
+    }
+    .check-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .faq-item summary {
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    @media (max-width: 900px) {
+      .treatment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .doctor-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 580px) {
+      .treatment-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body data-theme="teal">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#main" translate="no">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M12 8v8"/><path d="M8 12h8"/>
+          </svg>
+        </span>
+        <span>Bhagalpur Dental Clinic</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#treatments">Treatments</a>
+        <a href="#doctor">Dr. Sulekha</a>
+        <a href="#faq">FAQ</a>
+        <a href="#visit">Visit Clinic</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a class="btn btn-outline" href="tel:+918197411071">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Call</span>
+        </a>
+        <a class="btn btn-primary" href="https://wa.me/918197411071?text=Hi%20Bhagalpur%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span>Open All 7 Days • Boring Road Chauraha, Patna</span>
+          </p>
+          <h1>Gentle, Modern Dental Care Led by Dr. Sulekha</h1>
+          <p class="subhead">
+            14+ years of clinical experience in painless root canals, dental implants, braces, aligners, and family dentistry—with easy ground-floor access right behind Heera Panna Jewellery Shop.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#contact">Book Slot on WhatsApp</a>
+            <a class="btn btn-outline btn-lg" href="#treatments">View Treatments</a>
+          </div>
+
+          <dl class="metrics-strip">
+            <div class="metric">
+              <dt>Patient Rating</dt>
+              <dd>4.9 / 5</dd>
+            </div>
+            <div class="metric">
+              <dt>Experience</dt>
+              <dd>14+ Years</dd>
+            </div>
+            <div class="metric">
+              <dt>Clinic Hours</dt>
+              <dd>9 AM – 9 PM Daily</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="card inquiry-card" id="contact" aria-labelledby="booking-heading">
+          <div class="card-head">
+            <div>
+              <h2 id="booking-heading">Quick Appointment Desk</h2>
+              <p class="muted">Pick your concern and send straight to our clinic WhatsApp.</p>
+            </div>
+            <span class="status-pill">Open Daily</span>
+          </div>
+
+          <div class="slot-group" role="group" aria-label="Treatment concern">
+            <span class="slot-label">Primary Concern</span>
+            <div id="bd-pills" class="slot-pills">
+              <button type="button" class="slot-pill" aria-pressed="true" data-service="Tooth Pain / Root Canal">Tooth Pain / RCT</button>
+              <button type="button" class="slot-pill" aria-pressed="false" data-service="Dental Implants">Implants</button>
+              <button type="button" class="slot-pill" aria-pressed="false" data-service="Braces & Aligners">Braces / Aligners</button>
+              <button type="button" class="slot-pill" aria-pressed="false" data-service="Checkup / Kids Dental">Checkup / Kids</button>
+            </div>
+          </div>
+
+          <form id="bd-form" novalidate>
+            <div class="field">
+              <label for="bd-name">Patient Name</label>
+              <input type="text" id="bd-name" name="name" autocomplete="name" placeholder="Ravi Kumar…" required />
+            </div>
+            <div class="field">
+              <label for="bd-phone">Mobile / WhatsApp Number</label>
+              <input type="tel" id="bd-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210…" required />
+            </div>
+            <div class="field">
+              <label for="bd-slot">Preferred Day &amp; Time</label>
+              <input type="text" id="bd-slot" name="slot" autocomplete="off" placeholder="Today evening, tomorrow morning…" />
+            </div>
+            <p id="bd-feedback" class="form-feedback" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Confirm Request on WhatsApp</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="treatments" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Symptom &amp; Care Guide</p>
+            <h2>Routine &amp; Specialized Dental Treatments</h2>
+          </div>
+          <a class="text-link" href="tel:+918197411071">Call +91 81974 11071</a>
+        </div>
+
+        <div class="treatment-grid">
+          <article class="card service-card featured">
+            <h3 class="service-title">Root Canal Treatment (RCT)</h3>
+            <p class="muted">Targeted relief for severe toothache and infection using modern, comfortable procedures.</p>
+            <span class="service-meta">Same-day pain check</span>
+          </article>
+          <article class="card service-card">
+            <h3 class="service-title">Dental Implants</h3>
+            <p class="muted">Durable artificial tooth replacements engineered for natural look, bite, and confidence.</p>
+            <span class="service-meta">Long-term restoration</span>
+          </article>
+          <article class="card service-card">
+            <h3 class="service-title">Braces &amp; Clear Aligners</h3>
+            <p class="muted">Structured teeth straightening and bite correction plans for teens and adults.</p>
+            <span class="service-meta">Custom alignment plans</span>
+          </article>
+          <article class="card service-card">
+            <h3 class="service-title">Cosmetic Smile Correction</h3>
+            <p class="muted">Aesthetic restorations and smile enhancements tailored to natural tooth shade.</p>
+            <span class="service-meta">Smile consultations</span>
+          </article>
+          <article class="card service-card">
+            <h3 class="service-title">Extractions &amp; Gum Care</h3>
+            <p class="muted">Safe removal including impacted teeth, periodontal gum therapy, and bruxism care.</p>
+            <span class="service-meta">Sterile clinic protocol</span>
+          </article>
+          <article class="card service-card">
+            <h3 class="service-title">Paediatric Dental Care</h3>
+            <p class="muted">Gentle checkups and baby bottle tooth decay prevention for children.</p>
+            <span class="service-meta">Family-friendly care</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctor" class="section section-alt">
+      <div class="container doctor-grid">
+        <div>
+          <p class="section-eyebrow">Lead Dentist</p>
+          <h2 style="font-family:var(--font-display);font-size:clamp(1.5rem,2.7vw,2.05rem);margin:0 0 12px;">Dr. Sulekha &amp; Specialist Team</h2>
+          <p class="muted">
+            With over 14 years of practicing dentistry—including 13+ years of service with the Bihar Government Hospital Health Department—Dr. Sulekha leads a team focused on hygienic, ethical, and painless care for Patna families.
+          </p>
+          <ul class="trust-list">
+            <li>
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <span>Clean, hygienic operatories with modern dental equipment</span>
+            </li>
+            <li>
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <span>Convenient ground-floor location at Boring Road Chauraha</span>
+            </li>
+            <li>
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <span>Open Monday through Sunday, 9:00 AM to 9:00 PM</span>
+            </li>
+          </ul>
+        </div>
+
+        <ol class="steps-grid" style="grid-template-columns:1fr;">
+          <li class="card step-card">
+            <span class="step-num">01 • Choose Concern</span>
+            <h3>Select Your Treatment</h3>
+            <p class="muted">Pick pain relief, implants, braces, or a routine family checkup.</p>
+          </li>
+          <li class="card step-card">
+            <span class="step-num">02 • Instant WhatsApp</span>
+            <h3>Send Preferred Time</h3>
+            <p class="muted">Message the clinic desk directly without waiting on hold.</p>
+          </li>
+          <li class="card step-card">
+            <span class="step-num">03 • Visit Smoothly</span>
+            <h3>Walk In Ground Floor</h3>
+            <p class="muted">Easy access behind Heera Panna Jewellery Shop, Boring Road.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Helpful Info</p>
+            <h2>Common Patient Questions</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>What are your clinic timings, including Sundays?</summary>
+            <p>Bhagalpur Dental Clinic is open Monday to Sunday from 9:00 AM to 9:00 PM for routine checkups and urgent dental care.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where exactly is the clinic located?</summary>
+            <p>We are at G2 AMS Park, Ground Floor, Boring Road Chauraha (behind Heera Panna Jewellery Shop and Nandani Garment Shop), Patna, Bihar – 800001.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you offer both general and children’s dental care?</summary>
+            <p>Yes, treatments cover routine checkups, painless root canals, implants, braces/aligners, gum care, impacted tooth extraction, and paediatric care.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section section-alt">
+      <div class="container visit-grid">
+        <div class="card visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Clinic Address &amp; Hours</h3>
+          <p class="visit-primary">G2 AMS Park, Boring Road Chauraha (Ground Floor)</p>
+          <p class="muted">Behind Heera Panna Jewellery Shop &amp; Nandani Garment Shop, Patna – 800001 • Mon–Sun: 9:00 AM – 9:00 PM</p>
+        </div>
+
+        <div class="card visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Direct Appointment Desk</h3>
+          <p class="visit-primary">+91 81974 11071</p>
+          <div class="visit-actions">
+            <button type="button" id="bd-copy-btn" class="btn btn-outline">Copy Phone</button>
+            <a class="btn btn-primary" href="https://wa.me/918197411071?text=Hi%20Bhagalpur%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp Desk</a>
+            <span id="bd-copy-status" class="muted" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Bhagalpur Dental Clinic • Boring Road, Patna</span>
+      <div class="footer-links">
+        <a href="tel:+918197411071">+91 81974 11071</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#visit">Visit Clinic</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" role="region" aria-label="Quick clinic actions">
+    <a class="btn btn-outline" href="tel:+918197411071">Call Now</a>
+    <a class="btn btn-primary" href="#contact">Book Appointment</a>
+  </div>
+
+  <script>
+    let selectedService = "Tooth Pain / Root Canal";
+    const pills = document.querySelectorAll("#bd-pills .slot-pill");
+    pills.forEach((btn) => {
+      btn.onclick = () => {
+        selectedService = btn.dataset.service;
+        pills.forEach((p) => p.setAttribute("aria-pressed", "false"));
+        btn.setAttribute("aria-pressed", "true");
+      };
+    });
+
+    const form = document.getElementById("bd-form");
+    const feedback = document.getElementById("bd-feedback");
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      const nameEl = document.getElementById("bd-name");
+      const phoneEl = document.getElementById("bd-phone");
+      const slotEl = document.getElementById("bd-slot");
+      const name = nameEl.value.trim();
+      const phone = phoneEl.value.trim();
+      const slot = slotEl.value.trim();
+      if (!name) {
+        feedback.textContent = "Please enter patient name.";
+        nameEl.focus();
+        return;
+      }
+      if (phone.replace(/\D/g, "").length < 8) {
+        feedback.textContent = "Please enter a valid 10-digit mobile number.";
+        phoneEl.focus();
+        return;
+      }
+      feedback.textContent = "Opening WhatsApp…";
+      const msg = `Hi Bhagalpur Dental Clinic, I'm ${name} (${phone}). Concern: ${selectedService}. Preferred time: ${slot || "Next available slot"}.`;
+      window.open(`https://wa.me/918197411071?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    };
+
+    const copyBtn = document.getElementById("bd-copy-btn");
+    const copyStatus = document.getElementById("bd-copy-status");
+    copyBtn.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText("+91 81974 11071");
+        copyStatus.textContent = "Phone copied";
+        setTimeout(() => { copyStatus.textContent = ""; }, 2000);
+      } catch (_) {
+        copyStatus.textContent = "+91 81974 11071";
+      }
+    };
+  </script>
+</body>
+</html>
